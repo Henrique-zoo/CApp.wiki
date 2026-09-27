@@ -4,7 +4,7 @@
 - [Ambiente de desenvolvimento](Ambiente-de-desenvolvimento)
 - [Convenções de commits](Convenções-de-commits)
 - [Branches e pull requests](Branches-e-pull-requests)
-- [Código e documentação](Padroes-de-codigo-e-documentacao)
+- [Código e documentação](Padrões-de-código-e-documentação)
 - [Testes e BDD](Testes-e-BDD)
 
 **Projeto**
