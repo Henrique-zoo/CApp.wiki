@@ -2,7 +2,7 @@
 
 - [Início](Home)
 - [Ambiente de desenvolvimento](Ambiente-de-desenvolvimento)
-- [Convenções de commits](Convencoes-de-commits)
+- [Convenções de commits](Convenções-de-commits)
 - [Branches e pull requests](Branches-e-pull-requests)
 - [Código e documentação](Padroes-de-codigo-e-documentacao)
 - [Testes e BDD](Testes-e-BDD)
