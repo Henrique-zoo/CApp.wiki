@@ -7,7 +7,7 @@ comportamentais compartilhadas.
 ## Por onde começar
 
 1. Prepare o [ambiente de desenvolvimento](Ambiente-de-desenvolvimento).
-2. Consulte as [convenções de commits](Convencoes-de-commits) e o fluxo de
+2. Consulte as [convenções de commits](Conven%C3%A7%C3%B5es-de-commits) e o fluxo de
    [branches e pull requests](Branches-e-pull-requests).
 3. Siga os [padrões de código e documentação](Padroes-de-codigo-e-documentacao).
 4. Valide a entrega conforme o guia de [testes e BDD](Testes-e-BDD).
